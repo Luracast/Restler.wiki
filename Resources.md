@@ -10,5 +10,8 @@ is a discussion group on LinkedIn regarding API design.
 
 
 ### Clients
-
 [HTTP2_request](http://pear.php.net/package/HTTP_Request2) is a very useful package to create your own client in php.
+
+
+### Examples
+[From the creator of Restler](http://help.luracast.com/restler/examples/)
