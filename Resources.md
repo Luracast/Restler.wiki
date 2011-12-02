@@ -1,8 +1,14 @@
-### Here you will find different resources regarding REST API from different points.
+## Here you will find different resources regarding REST API from different points.
 
 
+### General
 [ApiGee](http://apigee.com/about/resources)
 has some very nice blog posts and webinars about different aspects of API design. I would advise to check their site when you are planning to build an API.
 
 [API Architects @ Linkedin](http://www.linkedin.com/groups?home=&gid=151744&trk=anet_ug_hm)
 is a discussion group on LinkedIn regarding API design.
+
+
+### Clients
+
+[HTTP2_request](http://pear.php.net/package/HTTP_Request2) is a very useful package to create your own client in php.
