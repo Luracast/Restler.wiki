@@ -8,7 +8,7 @@ has some very nice blog posts and webinars about different aspects of API design
 [API Architects @ Linkedin](http://www.linkedin.com/groups?home=&gid=151744&trk=anet_ug_hm)
 is a discussion group on LinkedIn regarding API design.
 
-[API Craft @ Google croups[(http://groups.google.com/group/api-craft)
+[API Craft @ Google croups](http://groups.google.com/group/api-craft)
 is also a discussion group but on Google Groups. This group has been created by ApiGee to discuss items and their webinars.
 
 ### Clients
