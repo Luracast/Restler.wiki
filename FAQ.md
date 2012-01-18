@@ -45,3 +45,15 @@ These HTTP verbs are used in the HTTP requests.
 ```
 
 ***
+
+Q. How do i execute a DELETE command.
+
+A.
+```php
+You will need to give the identifier in the url instead of in the body.
+
+For example: 
+DELETE http://help.luracast.com/restler/examples/_006_crud/index.php/author/2
+or
+DELETE http://help.luracast.com/restler/examples/_006_crud/index.php/author?id=2
+```
