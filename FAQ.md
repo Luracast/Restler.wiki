@@ -36,10 +36,12 @@ Q. What does CRUD mean?
 
 A. 
 ```php
-CRUD stands for Create Retrieve Update Delete.
+CRUD stands for Create Read Update Delete.
 
 You can map this to HTTP verbs as: Post Get Put Delete.
 
 These HTTP verbs are using in the request it self.
 
 ```
+
+***
