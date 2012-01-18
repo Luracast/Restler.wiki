@@ -5,6 +5,7 @@ If you have any questions in the meantime plesae go to the [Issues](https://gith
 
 
 Q. Can i create different custom routes to 1 function.
+
 A. Yes you can. Here is an example:
 
 ```php
