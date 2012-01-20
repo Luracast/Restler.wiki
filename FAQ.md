@@ -65,7 +65,7 @@ Q. How do i map functions to calls?
 
 A. You can do this in 2 different ways:
 
-1. Mapping with function names
+1. Mapping with function names:
 ```php
 <?php
 
@@ -84,12 +84,9 @@ function getFunction()
 
 ?>
 ```
+This counts for all methods ( get,post,put & delete )
 
-The same counts for post, put and delete methods
-
-
-2. Use phpdoc comments for the routing.
-
+2. Use phpdoc comments for the routing:
 ```php
 <?php
 
@@ -116,5 +113,4 @@ function AnOtherFunction() {
 
 ?>
 ```
-
-Again this counts for all other methods.
+Again this counts for all methods.
