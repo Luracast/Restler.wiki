@@ -57,3 +57,64 @@ DELETE http://help.luracast.com/restler/examples/_006_crud/index.php/author/2
 or
 DELETE http://help.luracast.com/restler/examples/_006_crud/index.php/author?id=2
 ```
+
+
+***
+
+Q. How do i map functions to calls?
+
+A. You can do this in 2 different ways:
+
+1. Mapping with function names
+```php
+<?php
+
+class classname
+
+function get() {
+/* This function maps to GET /classname */
+}
+
+
+function getFunction()
+/* This functions maps to GET /classname/Function */
+}
+
+}
+
+?>
+```
+
+The same counts for post, put and delete methods
+
+
+2. Use phpdoc comments for the routing.
+
+```php
+<?php
+
+class classname {
+
+/*
+* @url GET /
+*/
+
+function SomeFunctionName() {
+/* this function is being mapped to GET /classname */
+}
+
+
+/*
+* @url GET /Somethingelse
+*/
+
+function AnOtherFunction() {
+/* This function is being mapped to GET /classname/Somethingelse */
+}
+
+}
+
+?>
+```
+
+Again this counts for all other methods.
