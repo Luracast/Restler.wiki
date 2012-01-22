@@ -115,3 +115,23 @@ DELETE http://help.luracast.com/restler/examples/_006_crud/index.php/author?id=2
 ```
 
 ***
+
+Q. Which formats are currently supported?
+
+A. Currently the following formats are supported:
+1. xml
+2. json
+3. plist ( xml and binary )
+4. amf
+5. yaml
+
+***
+
+Q. How do I tell the API to give me the output in a certain format?
+
+A. There are 2 options you can do this.
+
+1. Use the header "HTTP_ACCEPT" field you can specify what kind of content you except.
+2. Put the extension in the end of the url http://host.com/api/helloworld.json
+
+***
