@@ -135,3 +135,24 @@ A. There are 2 options you can do this.
 2. Put the extension in the end of the url http://host.com/api/helloworld.json
 
 ***
+
+Q. My client doesn't support PUT or DELETE statements. How can i override this?
+
+A. You can set the header "HTTP_X_HTTP_METHOD_OVERRIDE" with the POST, GET, PUT or DELETE statement.
+
+***
+
+Q. I have production mode enabled and changed something to the routing but it doesn't work?
+
+A. In production mode RESTLER creates a routes.php cache file where all the routes are defined.
+This is done to avoid recreating the routes on the fly with every request.
+If you want to recreate the routes.php cache file, simply delete it or call the php function: refreshCache()
+
+***
+
+Q. I need an other output format. How do i implement that?
+
+A. Please check the code and search for 'iFormat'. This interface defines the functions that are being used. You can look at the json code for tips.
+
+***
+
