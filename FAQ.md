@@ -13,7 +13,7 @@ A. You can do this in 2 different ways:
 ```php
 <?php
 
-class classname
+class classname {
 
 function get() {
 /* This function maps to GET /classname */
