@@ -17,3 +17,8 @@ is also a discussion group but on Google Groups. This group has been created by 
 
 ### Examples
 [From the creator of Restler](http://help.luracast.com/restler/examples/)
+
+
+### Useful information
+
+[Response tree](http://i.stack.imgur.com/whhD1.png) is an overview about what response you need to send back.
