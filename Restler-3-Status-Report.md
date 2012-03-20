@@ -1,4 +1,4 @@
-(will be updated on progress)
+(will be updated on progress, by striking the completed task)
 
 ## Needed for Beta Release
 
