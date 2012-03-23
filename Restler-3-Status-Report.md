@@ -4,6 +4,7 @@
 
  - <del>Custom HTTP headers for success responses</del>
  - <del>Versioning support </del>
+ - <del>Support for HTTP PATCH </del>
  - Logging support (being worked on)
  - iRoute interface for creating custom Routers (being considered)
  - iHook interface for creating custom hooks for various functionalities in Restler (being considered)
