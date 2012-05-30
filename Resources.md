@@ -1,5 +1,8 @@
 ## Here you will find different resources regarding REST API from different points.
 
+### PHP Best Practices & Performance
+
+- [The PHP Benchmark](http://phpbench.com/)
 
 ### General
 [ApiGee](http://apigee.com/about/resources)
