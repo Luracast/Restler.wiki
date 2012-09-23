@@ -1,3 +1,7 @@
+
+> **Update:-** **Restler 3 SP1** is released, [try it out](https://github.com/Luracast/Restler/tree/v3) :) Also this list is old and not updated frequently, for more up to date progress tracking we are now using **[Trello](https://trello.com/b/NvmgZRd2)**.
+
+
 (will be updated on progress, by striking the completed task)
 
 ## Needed for Beta Release
