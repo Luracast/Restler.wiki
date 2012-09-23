@@ -7,12 +7,12 @@
  - <del>Support for HTTP PATCH </del>
  - Character Encoding Support (50% complete)
  - Logging support (being worked on)
- - iRoute interface for creating custom Routers (being considered)
- - iHook interface for creating custom hooks for various functionalities in Restler (being considered)
- - Validating parameters and iValidate interface (most likely in, this will avoid lot of boiler plate code in every method)
- - Overriding options for Default* (for example DefaultResponder)
- - Caching support (basic support completed. advanced options being considered)
- - Etag support (requires planning)
+ - <del>iRoute interface for creating custom Routers</del> (rejected for R3)
+ - <del>iHook interface for creating custom hooks for various functionalities in Restler</del> (rejected for R3)
+ - <del>Validating parameters and iValidate interface to avoid lot of boiler plate code in every method, auto document the api</del>
+ - <del>Overriding options for Default*</del> (for example DefaultResponder)
+ - Caching support (client side, proxy caching completed. advanced caching options planned)
+ - Etag support (planned)
  - Universal Routes/unlimited params  using * (example:- `GET target/*` to match any route that begins with `target` like `target\one\` `target\one\two\three` will call the respective function and pass all else as params)
  -  <del>Testing new routing syntax which allows more verbose urls (example:- `GET target/page{pageNumber}`)</del>
 
