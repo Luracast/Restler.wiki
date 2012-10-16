@@ -8,7 +8,7 @@
  - <del>Custom HTTP headers for success responses</del>
  - <del>Versioning support </del>
  - <del>Support for HTTP PATCH </del>
- - Character Encoding Support (50% complete)
+ - <del>Character Encoding Support </del>
  - Logging support (being worked on)
  - <del>iRoute interface for creating custom Routers</del> (rejected for R3)
  - <del>iHook interface for creating custom hooks for various functionalities in Restler</del> (rejected for R3)
