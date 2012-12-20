@@ -1,5 +1,19 @@
 # Doc Comments
 You may use the following php doc comments to annotate your methods.
+* @url
+* @access
+* @smart-auto-routing
+* @class
+* @cache
+* @expires
+* @throttle
+* @status
+* @header
+* @param
+* @throws
+* @return
+
+***
 
 All tags except @url can also be defined at the class level.
 ## @url
@@ -79,7 +93,7 @@ Documents possible error responses for the API call.
 ###Example:
     @throws 404 No Author for specified id
 ***
-##@return]
+##@return
 Documents the structure of success response, user defined classes must extend iValueObject.
 ### Syntax:
     @return type [Description]
