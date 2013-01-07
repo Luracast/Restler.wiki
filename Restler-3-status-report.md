@@ -1,4 +1,4 @@
-> **Update:-** **Restler 3 RC** is released, [try it out](https://github.com/Luracast/Restler/tree/v3) :) Also this list is old and not updated frequently, for more up to date progress tracking we are now using **[Trello](https://trello.com/board/restler-3/507d8386884ea01d31858213)**.
+> **Update:-** **Restler 3 RC** is released, [try it out](https://github.com/Luracast/Restler) :) Also this list is old and not updated frequently, for more up to date progress tracking we are now using **[Trello](https://trello.com/board/restler-3/507d8386884ea01d31858213)**.
 
 
 (progress is updated by striking the completed task)
