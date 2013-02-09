@@ -1,4 +1,4 @@
-When Using Restler 3 for API that need to be supported cross domain.  You can place these items in the beginning of your php file.
+When Using Restler 3 for APIs that need to be supported cross domain.  You can place these items in the beginning of your php file to allow Cross Origin Requests.
 
     header('Access-Control-Allow-Origin: *');
     header('Access-Control-Allow-Methods: POST, GET, OPTIONS, PUT, PATCH, DELETE');
