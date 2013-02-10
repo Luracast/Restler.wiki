@@ -14,12 +14,11 @@ if(array_key_exists('HTTP_ACCESS_CONTROL_REQUEST_HEADERS', $_SERVER)) {
 //continue with rest of your index.php
 ```
 
-`Allow Origin *` allows any domain to request your api
+`Access-Control-Allow-Origin: *`: allows any domain to request your api
 
 
-Allow Methods Allows any of the listed methods to be sent to your api
+`Access-Control-Allow-Methods`: Allows any of the listed methods to be sent to your api
 
-`Max-Age: 1000`: sets wither the browser Caches the Result So it always requests a new copy after 1000 seconds
-
+`Access-Control-Max-Age: 1000`: sets wither the browser Caches the Result So it always requests a new copy after 1000 seconds
 
 
