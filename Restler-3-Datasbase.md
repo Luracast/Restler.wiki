@@ -1,7 +1,11 @@
 # Which DB/ORM/ActiveRecord Library goes well with Restler 3?
 ## User contributed page
 
-Restler can work with any database layer so we did not provide any explicitly. Here are some of the choices suggested by Restler 3 users. Please add your suggestions and recommendations by editing this page. It started as an issue [#101](https://github.com/Luracast/Restler/issues/101) and copied here for more visibility and user contribution
+Restler can work with any database layer so we did not provide any explicitly. Here are some of the choices suggested by Restler 3 users. Please add your suggestions and recommendations by editing this page. 
+
+It started as an issue [#101](https://github.com/Luracast/Restler/issues/101) and copied here for more visibility and user contribution
+
+Check out http://stackoverflow.com/questions/108699/good-php-orm-library for more options
 
 > ***
 > #### [@Arul-](https://github.com/Arul-) suggests:
