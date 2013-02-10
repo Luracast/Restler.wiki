@@ -3,9 +3,9 @@
 
 Restler can work with any database layer so we did not provide any explicitly. Here are some of the choices suggested by Restler 3 users. Please add your suggestions and recommendations by editing this page. It started as an issue [#101](https://github.com/Luracast/Restler/issues/101) and copied here for more visibility and user contribution
 
-***
-
-#### [@Arul-](https://github.com/Arul-) suggests:
+> ***
+> #### [@Arul-](https://github.com/Arul-) suggests:
+> ***
  
 RedBean
 -------------
@@ -32,9 +32,9 @@ Doctrine 2
 --------------
 A Object Relational Mapper and the Database Abstraction Layer. I have heard from many that it is good. I havent tested it personally myself yet. It is also making use of Annotations similar to restler, I just need to check and make sure these annotations do not conflict
 
-***
-
-#### [@nickl-](https://github.com/nickl-) suggests:
+> ***
+> #### [@nickl-](https://github.com/nickl-) suggests:
+> ***
 
 [Respect/Relational](https://github.com/Respect/Relational)
 -------------------
