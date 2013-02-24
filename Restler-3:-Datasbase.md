@@ -45,20 +45,20 @@ Once you setup your database in your index.php as shown below
 
 ```php
 <?php
-require_once '../vendor/restler.php';
+require_once '../vendor/bin/restler.php';
 
 use Luracast\Restler\Restler;
 use Capsule\Database\Connection;
 
-Connection::make('main', [
-    'driver'    => 'mysql',
-    'host'      => 'localhost',
-    'database'  => 'mydb',
-    'username'  => 'me',
-    'password'  => '*****',
+Connection::make('main', array(
+    'driver' => 'mysql',
+    'host' => 'localhost',
+    'database' => 'foodmento_v1',
+    'username' => 'root',
+    'password' => '',
     'collation' => 'utf8_general_ci',
-    'prefix'    => '',
-], true);
+    'prefix' => '',
+), true);
 
 $r = new Restler();
 $r->addAPIClass('MyApiClass');
