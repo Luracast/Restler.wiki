@@ -83,8 +83,7 @@ class MyApiClass
 > #### [@nickl-](https://github.com/nickl-) suggests:
 > ***
 
-[Respect/Relational](https://github.com/Respect/Relational)
--------------------
+## [Respect/Relational](https://github.com/Respect/Relational)
 Respect/Relational the fluent Relational database persistence tool.
 
 ### Features:
