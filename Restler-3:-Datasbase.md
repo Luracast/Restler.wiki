@@ -48,7 +48,7 @@ Once you setup your database in your index.php as shown below
 require_once '../vendor/restler.php';
 
 use Luracast\Restler\Restler;
-use Capsule\Database;
+use Capsule\Database\Connection;
 
 Connection::make('main', [
     'driver'    => 'mysql',
