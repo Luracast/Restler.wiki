@@ -85,10 +85,64 @@ class MyApiClass
 
 [Respect/Relational](https://github.com/Respect/Relational)
 -------------------
-Respect/Relational at the risk of sounding biased I will refrain from personal motivations and only quote the key points as per the documentation.
+Respect/Relational the fluent Relational database persistence tool.
 
+### Features:
 * Near-zero configuration.
 * Fluent interfaces like `$mapper->author[7]->fetch();`
 * Adapts itself to different database styles.
 * Records are handled as Plain Data Object.
 * No need to generate a thing, nada, nothing, zilch, bugger all!
+
+### Sample DB
+```sql
+   author (id INT AUTO_INCREMENT, name VARCHAR(32))
+   post (id INT AUTO_INCREMENT, author_id INT, title VARCHAR(255), text TEXT, created_at TIMESTAMP)
+   comment (id INT AUTO_INCREMENT, post_id INT text TEXT, created_at TIMESTAMP)
+```
+
+### Sample implementation
+
+```php
+<?php 
+
+      use Respect\Relational\Mapper;
+      $mapper = new Mapper(new PDO('sqlite:database.sq3'));
+      
+      /** fetching */
+      $authors = $mapper->author->fetchAll();
+      foreach ($authors as $author) {
+          echo $author->name . PHP_EOL;
+      }      
+      
+      /** persisting *//
+      $alexandre = new stdClass;
+      $alexandre->name = 'Alexandre Gaigalas';
+      $alexandre->created_at = date('Y-m-d H:i:s');
+
+      $mapper->author->persist($alexandre);
+      $mapper->flush();
+      
+      /** complex joins */
+      $manyComments = $mapper->comment->post->author[42]->fetchAll();
+      
+      /** conditions */
+      $mapper->post(array("created_at >="=>strtotime('2012-01-01'))->fetchAll();
+      
+      /** order and limiting
+      $mapper->comment->post[5]->fetchAll(Sql::orderBy('comment.created_at')->limit(20));
+      
+      
+```
+
+Also comes with the fluent SQL builder or DbClass
+
+```
+<?php
+      $db = new Db(new Pdo('sqlite:mydb.sq3'));
+      $db->select('*')->from('author')->fetchAll(function($obj) {
+          return AuthorFactory::create((array) $obj);
+      });
+```
+
+
