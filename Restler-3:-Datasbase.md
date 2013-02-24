@@ -21,6 +21,7 @@ CodeIgniter DB
 In another project I had to help 2 developers using codeigniter and [rest server] (https://github.com/philsturgeon/codeigniter-restserver) plugin to move to restler. In order to make them feel as home I used codeigniter db, which is part of codeigniter but [David Dula](http://blog.documentopia.com/author/dave/) had removed all the dependencies and made it standalone. I used [Stand Alone CI Activerecord - Based on 2.1.0](http://www.documentopia.com/downloads/) and made some improvements. I created a base class called API and created an instance of the db object as the db property so that the code we write in code igniter model such as the following can be copy pasted into restler api class as is
 
 ```php
+<?php
 $query = $this->db->get('object',1,0);
 $row = $query->result_array();
 return $row;
@@ -35,6 +36,48 @@ I have tried [propel](http://propelorm.org/) some time back. It has some initial
 Doctrine 2
 --------------
 A Object Relational Mapper and the Database Abstraction Layer. I have heard from many that it is good. I havent tested it personally myself yet. It is also making use of Annotations similar to restler, I just need to check and make sure these annotations do not conflict
+
+[Capsule](https://github.com/dandoescode/capsule)
+--------
+Do you like [Laravel framework and Eloquent ORM](http://laravel.com/docs/database/eloquent)? Then you can use Capsule which packages the Eloquent ORM for standalone use, perfect for Restler 3.
+
+Once you setup your database in your index.php as shown below
+
+```php
+<?php
+require_once '../vendor/restler.php';
+
+use Luracast\Restler\Restler;
+use Capsule\Database;
+
+Connection::make('main', [
+    'driver'    => 'mysql',
+    'host'      => 'localhost',
+    'database'  => 'mydb',
+    'username'  => 'me',
+    'password'  => '*****',
+    'collation' => 'utf8_general_ci',
+    'prefix'    => '',
+], true);
+
+$r = new Restler();
+$r->addAPIClass('MyApiClass');
+$r->handle();
+```
+You should be able to use the DB in your api methods. For example
+
+```php
+<?php
+use Capsule\DB;
+
+class MyApiClass
+{
+    function get()
+    {
+        return DB::table('foo')->select('*')->get();
+    }
+}
+```
 
 > ***
 > #### [@nickl-](https://github.com/nickl-) suggests:
