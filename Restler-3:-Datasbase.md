@@ -84,6 +84,7 @@ class MyApiClass
 > ***
 
 ## [Respect/Relational](https://github.com/Respect/Relational)
+
 Respect/Relational the fluent Relational database persistence tool.
 
 ### Features:
@@ -143,5 +144,4 @@ Also comes with the fluent SQL builder or DbClass
           return AuthorFactory::create((array) $obj);
       });
 ```
-
 
