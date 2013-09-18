@@ -2,3 +2,6 @@
 ### Please edit this page and add your details such as company name and API/documentation URL
 
 This will help the world to realise the size of the restler community, which is important for the growth and success of Restler, an inspiration for fellow Restler developers, and also serve as a listing of API for consumers
+
+
+- [Spike the designer CMS](http://www.spikecms.com/) - Documentation http://www.spikecms.com/docs/spike-api
