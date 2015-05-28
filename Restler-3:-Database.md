@@ -137,7 +137,7 @@ Respect/Relational the fluent Relational database persistence tool.
 
 Also comes with the fluent SQL builder or DbClass
 
-```
+```php
 <?php
       $db = new Db(new Pdo('sqlite:mydb.sq3'));
       $db->select('*')->from('author')->fetchAll(function($obj) {
